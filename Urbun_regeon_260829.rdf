@@ -11,25 +11,17 @@
      xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
      xmlns:untitled-ontology-85="http://www.semanticweb.org/user/ontologies/2025/10/untitled-ontology-85#">
     <owl:Ontology rdf:about="http://www.semanticweb.org/user/ontologies/2025/10/untitled-ontology-85"/>
-    
-
-
-    <!-- 
-    ///////////////////////////////////////////////////////////////////////////////////////
-    //
-    // Annotation properties
-    //
-    ///////////////////////////////////////////////////////////////////////////////////////
-     -->
-
-    
+<!-- 
+ 	Модель описує типові компоненти, послуги, загрози і механізми поширення каскадних ефектів 
+	у пов'язаних міських структурах, що створює можливість комп'ютерного прогнозування наслідків 
+	каскадних подій, включаючи й виявлення найбільш небезпечних прихованих залежностей між 
+	критичними компонентами.
+-->
 
 
     <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
 
     <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
-    
-
 
     <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
